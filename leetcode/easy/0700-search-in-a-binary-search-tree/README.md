@@ -39,8 +39,8 @@ Output: []
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 21 MB (beats 41.24%)  
-**Submitted:** 2026-09-03T16:11:21.873Z  
+**Memory:** 20.8 MB (beats 76.83%)  
+**Submitted:** 2026-11-29T12:01:31.714Z  
 
 ```py
 class Solution:
