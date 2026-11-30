@@ -12,21 +12,27 @@ A  **shift**  on `s` consists of moving the leftmost character of `s` to the rig
 
  
 
+Original
+Python3
  **Example 1:** 
 
-```
-Input: s = "abcde", goal = "cdeab"
-Output: true
+ **Input:**  s = "abcde", goal = "cdeab"
 
-```
+ **Output:**  true
+
+ **Explanation:** 
+
+Rotating `s` to the left by 2 positions moves `"ab"` to the end, resulting in `"cdeab"`, which is equal to `goal`.
 
  **Example 2:** 
 
-```
-Input: s = "abcde", goal = "abced"
-Output: false
+ **Input:**  s = "abcde", goal = "abced"
 
-```
+ **Output:**  false
+
+ **Explanation:** 
+
+No sequence of rotations of `s` can produce `"abced"`. The characters appear in a different relative order, so `goal` is not a rotation of `s`.
 
  
 
@@ -39,8 +45,8 @@ Output: false
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.3 MB (beats 15.88%)  
-**Submitted:** 2026-08-14T15:45:53.243Z  
+**Memory:** 19.2 MB (beats 64.57%)  
+**Submitted:** 2026-11-30T16:38:44.969Z  
 
 ```py
 class Solution:
