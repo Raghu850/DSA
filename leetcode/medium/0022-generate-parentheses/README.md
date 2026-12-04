@@ -36,27 +36,38 @@ Output: ["()"]
 
 **Language:** Python  
 **Runtime:** 2 ms (beats 19.67%)  
-**Memory:** 19.3 MB (beats 47.53%)  
-**Submitted:** 2026-12-04T17:15:26.151Z  
+**Memory:** 19.4 MB (beats 17.41%)  
+**Submitted:** 2026-12-04T17:15:44.856Z  
 
 ```py
 class Solution:
     def generateParenthesis(self, n: int) -> List[str]:
-        res=[]
-        def backtrack(curr,opened,close):
-            if len(curr)==(n*2):
-                res.append("".join(curr))
+        result = []
+        path = []
+
+        def backtrack(open_count, close_count):
+
+            if len(path) == 2 * n:
+                result.append("".join(path))
                 return
-            if opened!=n:
-                curr.append("(")
-                backtrack(curr,opened+1,close)
-                curr.pop()
-            if close<opened:
-                curr.append(")")
-                backtrack(curr,opened,close+1)
-                curr.pop()
-        backtrack([],0,0)
-        return res
+
+            if open_count < n:
+                path.append("(")
+
+                backtrack(open_count + 1, close_count)
+
+                path.pop()
+
+            if close_count < open_count:
+                path.append(")")
+
+                backtrack(open_count, close_count + 1)
+
+                path.pop()
+
+        backtrack(0,0)
+
+        return result
 ```
 
 ---
