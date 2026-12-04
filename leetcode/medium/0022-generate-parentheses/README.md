@@ -35,9 +35,9 @@ Output: ["()"]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 19.67%)  
-**Memory:** 19.4 MB (beats 17.41%)  
-**Submitted:** 2026-12-04T17:15:44.856Z  
+**Runtime:** 0 ms  
+**Memory:** 19.1 MB  
+**Submitted:** 2026-12-04T17:15:51.457Z  
 
 ```py
 class Solution:
