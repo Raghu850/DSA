@@ -8,6 +8,8 @@ Given a string `s`, return  *the longest*   *palindromic*   *substring*  in `s`.
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -35,9 +37,9 @@ Output: "bb"
 ## Solution
 
 **Language:** Python  
-**Runtime:** 111 ms (beats 96.72%)  
-**Memory:** 19.3 MB (beats 69.01%)  
-**Submitted:** 2026-08-16T16:53:46.718Z  
+**Runtime:** 118 ms (beats 96.43%)  
+**Memory:** 19.2 MB (beats 69.26%)  
+**Submitted:** 2026-12-05T15:40:56.777Z  
 
 ```py
 class Solution:
