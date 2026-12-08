@@ -10,6 +10,8 @@ Do not solve it with built-in functions (i.e., like `__builtin_popcount` in C++)
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -53,8 +55,8 @@ Explanation:
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 21 MB (beats 5.84%)  
-**Submitted:** 2026-09-28T15:15:53.650Z  
+**Memory:** 21 MB (beats 6.92%)  
+**Submitted:** 2026-12-08T15:43:16.547Z  
 
 ```py
 class Solution:
