@@ -55,27 +55,37 @@ Explanation: The next greater element for each value of nums1 is as follows:
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 58.45%)  
-**Memory:** 19 MB (beats 98.93%)  
-**Submitted:** 2026-12-10T15:31:27.584Z  
+**Runtime:** 0 ms  
+**Memory:** 19.2 MB  
+**Submitted:** 2026-12-10T15:31:46.249Z  
 
 ```py
 class Solution:
-    def nextGreaterElement(self, nums1: List[int], nums: List[int]) -> List[int]:
-        f={}
-        s=[]
-        for i in range(len(nums)-1,-1,-1):
-            while s and nums[s[-1]]<=nums[i]:
-                s.pop()
-            if s:
-                f[nums[i]]=nums[s[-1]]
+    def nextGreaterElement(self, nums1: list[int], arr: list[int]) -> list[int]:
+        """
+        :type nums1: List[int]
+        :type nums2: List[int]
+        :rtype: List[int]
+        """
+        n=len(arr)
+        ans={}
+        st=[]
+
+        for i in range(n-1,-1,-1):
+            while len(st)>0 and st[-1]<=arr[i]:
+                st.pop()
+            if len(st)==0:
+                ans[arr[i]]=-1
             else:
-                f[nums[i]]=-1
-            s.append(i)
-        l=[]
+                ans[arr[i]]=st[-1]
+
+            st.append(arr[i])
+            
+        res=[]
         for i in nums1:
-            l.append(f[i])
-        return l
+            res.append(ans[i])
+        
+        return res
 ```
 
 ---
