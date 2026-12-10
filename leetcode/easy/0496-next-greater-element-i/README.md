@@ -55,9 +55,9 @@ Explanation: The next greater element for each value of nums1 is as follows:
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.2 MB  
-**Submitted:** 2026-12-10T15:31:46.249Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.2 MB (beats 87.13%)  
+**Submitted:** 2026-12-10T15:31:50.286Z  
 
 ```py
 class Solution:
