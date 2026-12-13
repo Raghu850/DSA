@@ -38,9 +38,9 @@ Output: 3
 ## Solution
 
 **Language:** Python  
-**Runtime:** 3 ms (beats 89.52%)  
-**Memory:** 20.3 MB (beats 53.57%)  
-**Submitted:** 2026-08-31T13:47:59.879Z  
+**Runtime:** 4 ms (beats 94.59%)  
+**Memory:** 20.3 MB (beats 39.98%)  
+**Submitted:** 2026-12-13T14:24:37.360Z  
 
 ```py
 # Definition for a binary tree node.
