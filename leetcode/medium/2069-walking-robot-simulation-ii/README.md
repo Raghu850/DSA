@@ -59,9 +59,9 @@ robot.getDir(); // return "West"
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.4 MB  
-**Submitted:** 2026-12-15T05:38:29.308Z  
+**Runtime:** 137 ms (beats 54.64%)  
+**Memory:** 24 MB (beats 26.80%)  
+**Submitted:** 2026-12-15T05:38:35.058Z  
 
 ```py
 class Robot:
