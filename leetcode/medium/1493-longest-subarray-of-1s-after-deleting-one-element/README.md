@@ -4,12 +4,14 @@
 
 ## Problem
 
-Given a binary array `nums`, you should delete one element from it.
+You are given a binary array `nums`, you should delete **one** element from it.
 
-Return  *the size of the longest non-empty subarray containing only* `1` *'s in the resulting array*. Return `0` if there is no such subarray.
+Return the size of the **longest non-empty subarray** containing only 1's in the resulting array. Return 0 if there is no such **subarray**.
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -41,15 +43,15 @@ Explanation: You must delete one element.
 
  **Constraints:** 
 
-- 1 <= nums.length <= 105
-- nums[i] is either 0 or 1.
+- `1 <= nums.length <= 105`
+- `nums[i]` is either 0 or 1.
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 23 ms (beats 96.19%)  
-**Memory:** 24.4 MB (beats 51.92%)  
-**Submitted:** 2026-08-20T04:45:04.591Z  
+**Runtime:** 29 ms (beats 93.31%)  
+**Memory:** 24.3 MB (beats 58.46%)  
+**Submitted:** 2026-12-18T11:37:17.947Z  
 
 ```py
 class Solution:
