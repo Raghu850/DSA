@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given two strings `word1` and `word2`, return  *the minimum number of operations required to convert `word1` to `word2`*.
+Given two strings `word1` and `word2`, return *the minimum number of operations required to convert `word1` to `word2`*.
 
 You have the following three operations permitted on a word:
 
@@ -14,6 +14,8 @@ You have the following three operations permitted on a word:
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -44,15 +46,15 @@ exection -> execution (insert 'u')
 
  **Constraints:** 
 
-- 0 <= word1.length, word2.length <= 500
-- word1 and word2 consist of lowercase English letters.
+- `0 <= word1.length, word2.length <= 500`
+- `word1` and `word2` consist of lowercase English letters.
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 29 ms (beats 91.36%)  
-**Memory:** 25.8 MB (beats 10.94%)  
-**Submitted:** 2026-09-28T15:10:52.845Z  
+**Runtime:** 27 ms (beats 97.98%)  
+**Memory:** 25.6 MB (beats 12.15%)  
+**Submitted:** 2026-12-19T16:14:17.337Z  
 
 ```py
 class Solution:
