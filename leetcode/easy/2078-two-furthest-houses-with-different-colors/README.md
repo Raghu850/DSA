@@ -4,11 +4,11 @@
 
 ## Problem
 
-There are `n` houses evenly lined up on the street, and each house is beautifully painted. You are given a  **0-indexed**  integer array `colors` of length `n`, where `colors[i]` represents the color of the `ith` house.
+There are `n` houses evenly lined up on the street, and each house is beautifully painted. You are given a **0-indexed** integer array `colors` of length `n`, where `colors[i]` represents the color of the `ith` house.
 
-Return  *the  **maximum**  distance between  **two**  houses with  **different**  colors*.
+Return *the **maximum** distance between **two** houses with **different** colors*.
 
-The distance between the `ith` and `jth` houses is `abs(i - j)`, where `abs(x)` is the  **absolute value**  of `x`.
+The distance between the `ith` and `jth` houses is `abs(i - j)`, where `abs(x)` is the **absolute value** of `x`.
 
  
 
@@ -49,17 +49,17 @@ House 0 has color 0, and house 1 has color 1. The distance between them is abs(0
 
  **Constraints:** 
 
-- n == colors.length
-- 2 <= n <= 100
-- 0 <= colors[i] <= 100
-- Test data are generated such that at least two houses have different colors.
+- `n == colors.length`
+- `2 <= n <= 100`
+- `0 <= colors[i] <= 100`
+- Test data are generated such that **at least** two houses have different colors.
 
 ## Solution
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.4 MB (beats 8.18%)  
-**Submitted:** 2026-12-01T16:21:56.403Z  
+**Memory:** 19.2 MB (beats 58.32%)  
+**Submitted:** 2026-12-21T15:37:55.134Z  
 
 ```py
 class Solution:
